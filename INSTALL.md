@@ -17,13 +17,7 @@ conda activate [env_name]
 - Install `PyTorch==2.3.0` and `torchvision==0.18.0` with `CUDA==12.1`:
 
 ```bash
-conda install pytorch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 cudatoolkit=12.1 -c pytorch
-```
-
-- Clone `mmdetection` repo inside `OD-VIRAT` directory:
-```bash
-cd OD-VIRAT
-git clone https://github.com/open-mmlab/mmdetection.git
+pip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/cu121
 ```
 
 - Install the following prerequisite libraries for  `mmdetection`:
@@ -35,7 +29,6 @@ mim install "mmcv>=2.0.0"
 
 - Now install  `mmdetection`:
 ```bash
-cd mmdetection
 pip install -v -e .
 ```   
 
